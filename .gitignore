@@ -1,0 +1,18 @@
+# 本地凭据与配置
+.env
+.env.*
+!.env.example
+.local/
+.local-config/
+
+# Python 运行与测试缓存（如采用 Python）
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+{
+  "endpoint": "https://oss-cn-beijing.aliyuncs.com",
+  "region": "cn-beijing",
+  "bucket": "p-cloudspace",
+  "access": "private",
+  "namespace": "project-a"
+}
